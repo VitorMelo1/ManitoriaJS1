@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manitoria — O que é JavaScript?</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="manitoriaPronta.css" />
+</head>
+<body>
+  <header class="hero">
+    <p class="badge">Manitoria · base para aula</p>
+    <h1>O que é <span class="accent">JavaScript</span>?</h1>
+    <p class="lead">
+      Uma linguagem que roda no navegador (e em outros lugares) e deixa a página
+      <strong>reagir</strong> ao que o usuário faz.
+    </p>
+    <nav class="toc" aria-label="Seções da apresentação">
+      <a href="#tres">Três pilares</a>
+      <a href="#onde">Onde roda</a>
+      <a href="#exemplos">Experimentos</a>
+      <a href="#resumo">Resumo</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="tres" class="section">
+      <h2>Três pilares da web</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>HTML</h3>
+          <p>Estrutura e significado: títulos, parágrafos, botões, links.</p>
+        </article>
+        <article class="card">
+          <h3>CSS</h3>
+          <p>Aparência: cores, tamanhos, layout, animações visuais.</p>
+        </article>
+        <article class="card card--js">
+          <h3>JavaScript</h3>
+          <p>Comportamento: clicou? mudou? calculou? salvou? Isso é JS.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="onde" class="section section--alt">
+      <h2>Onde o JavaScript roda?</h2>
+      <ul class="list">
+        <li><strong>No navegador</strong> — interage com a página (DOM), eventos de clique, formulários.</li>
+        <li><strong>No servidor</strong> — com Node.js, APIs, bancos (tópico para depois).</li>
+        <li><strong>Resumo para iniciante:</strong> pense em JS como a “lógica” por trás do que você vê no site.</li>
+      </ul>
+    </section>
+
+    <section id="exemplos" class="section">
+      <h2>Experimentos ao vivo</h2>
+      <p class="hint">Cada bloco tem um botão. O código está comentado no arquivo <code>manitoriaPronta.js</code>.</p>
+
+      <div class="demo">
+        <h3>1 — Mensagem no “console”</h3>
+        <p>Desenvolvedores usam <code>console.log()</code> para ver valores enquanto programam.</p>
+        <button type="button" class="btn" id="btnLog">Rodar console.log</button>
+        <pre class="output" id="outLog" role="status" aria-live="polite"></pre>
+      </div>
+
+      <div class="demo">
+        <h3>2 — Mudar o texto da página</h3>
+        <p>JS pode buscar um elemento e alterar o que está escrito.</p>
+        <p id="textoDinamico" class="dinamico">Este texto pode mudar.</p>
+        <button type="button" class="btn" id="btnTexto">Trocar texto</button>
+      </div>
+
+      <div class="demo">
+        <h3>3 — Variáveis e números</h3>
+        <p><code>let</code> guarda um valor que pode mudar depois.</p>
+        <button type="button" class="btn" id="btnContar">Contar +1</button>
+        <p class="contador">Contagem: <strong id="valorContador">0</strong></p>
+      </div>
+
+      <div class="demo">
+        <h3>4 — Decisão (if)</h3>
+        <p>“Se” algo for verdade, faça uma coisa; senão, faça outra.</p>
+        <button type="button" class="btn" id="btnParOuImpar">Sortear número e dizer par ou ímpar</button>
+        <p id="outParImpar" class="result"></p>
+      </div>
+    </section>
+
+    <section id="resumo" class="section section--alt">
+      <h2>Resumo para a turma</h2>
+      <ol class="resumo">
+        <li>JS é uma <strong>linguagem de programação</strong> — você escreve instruções que o computador segue.</li>
+        <li>Ela costuma trabalhar junto com HTML (estrutura) e CSS (estilo).</li>
+        <li>Eventos (clique, tecla, envio de formulário) disparam código JS.</li>
+        <li>O próximo passo é aprender: variáveis, funções, arrays e laços — sempre praticando no navegador.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Arquivos: <code>manitoriaPronta.html</code>, <code>manitoriaPronta.css</code>, <code>manitoriaPronta.js</code></p>
+    <p>Abra o HTML no navegador (duplo clique ou “Abrir com”) para apresentar.</p>
+  </footer>
+
+  <script src="manitoriaPronta.js"></script>
+</body>
+</html>
